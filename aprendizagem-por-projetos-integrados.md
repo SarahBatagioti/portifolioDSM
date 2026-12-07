@@ -1,5 +1,89 @@
 # 💡 Aprendizagem por Projetos Integrados - Meus Projetos
 
+### 🗺️ [**Geomash • 2026.2**](https://github.com/Equipe-Beavers/API-5-Sem-Tecsys)
+
+<img src="arquivos/Geomash.png" width="100"/>
+
+#### 📑 **Descrição do Problema**
+
+A empresa **Tecsys** enfrenta o desafio de apoiar distribuidoras de energia elétrica no planejamento de redes de radiofrequência (RF), especialmente no dimensionamento e posicionamento estratégico de gateways em campo.
+
+Devido ao grande volume de dados geográficos e à quantidade de possíveis locais de instalação, o planejamento manual torna-se complexo, custoso e pouco eficiente.
+
+Além disso, fatores como **relevo, edificações, vegetação e características técnicas dos dispositivos** influenciam diretamente a propagação do sinal, dificultando a definição dos melhores locais de instalação e a otimização da cobertura da rede.
+
+#### 🎯 **Solução**
+
+O **Geomash** foi desenvolvido em parceria com a empresa **Tecsys** para oferecer uma solução de **planejamento e otimização da cobertura de radiofrequência em redes de distribuição de energia elétrica**.
+
+A aplicação utiliza dados geográficos e parâmetros técnicos para analisar diferentes cenários e recomendar os locais mais adequados para a instalação de gateways, considerando fatores ambientais e critérios de instalação.
+
+O sistema conta com recursos como:
+
+- Visualização e interação com dados geográficos em mapas
+- Seleção personalizada de ativos por meio da delimitação de áreas no mapa
+- Configuração de parâmetros técnicos de radiofrequência
+- Personalização dos critérios de instalação dos gateways
+- Análise de fatores geográficos e ambientais que influenciam a propagação do sinal
+- Recomendação automatizada de locais para instalação de gateways
+- Geração de cenários alternativos de implantação
+- Exportação dos resultados em relatórios PDF
+- Gerenciamento de estudos e autenticação de usuários
+
+Esse conjunto de funcionalidades contribui para **otimizar a cobertura de radiofrequência**, **reduzir custos operacionais** e **apoiar a tomada de decisões estratégicas** no planejamento de redes de comunicação.
+
+#### 🖥️ **Tecnologias Utilizadas**
+
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+
+#### 💪 **Contribuições Pessoais**
+
+Nesse semestre atuei como **Product Owner (PO)** da equipe Beavers, unindo visão de produto, experiência do usuário e engenharia de software.
+
+Entre as principais contribuições, destaco:
+
+- **Levantamento e validação de requisitos** junto ao cliente.
+- **Elaboração e priorização do Product Backlog**.
+- **Construção do Sprint Backlog**.
+- **Comunicação contínua com o cliente** para esclarecimento de dúvidas e validação das regras de negócio.
+- **Prototipação de todas as interfaces da aplicação** utilizando o Figma.
+- **Orientação da equipe de desenvolvimento** quanto às regras de negócio.
+- **Testes dos Pull Requests (PRs)** para validação dos requisitos, regras de negócio e experiência do usuário.
+- **Elaboração e condução das apresentações** ao final de cada sprint.
+
+#### 🛠️ **Hard Skills Efetivamente Desenvolvidas**
+
+- **Engenharia de Requisitos**: levantamento, documentação e validação de requisitos.
+- **Gestão de Produto**: construção e priorização de backlogs.
+- **UI/UX Design e Figma**: prototipação de interfaces e fluxos de navegação.
+- **Flutter e Dart**: compreensão da estrutura e funcionamento do front-end da aplicação.
+- **Python**: compreensão dos processos de extração, transformação e carregamento de dados (ETL).
+- **Git e GitHub**: versionamento, acompanhamento e testes de Pull Requests.
+- **Testes Funcionais**: validação de funcionalidades e regras de negócio.
+- **Geoprocessamento e Radiofrequência**: compreensão dos conceitos técnicos aplicados ao projeto.
+- **Scrum**: planejamento e gerenciamento de entregas incrementais.
+
+#### 🧠 **Soft Skills Efetivamente Desenvolvidas**
+
+- **Visão de Produto**: direcionamento das entregas para as necessidades do cliente.
+- **Comunicação Assertiva**: alinhamento entre cliente e equipe de desenvolvimento.
+- **Liderança**: orientação da equipe quanto aos objetivos do produto.
+- **Pensamento Analítico**: interpretação de requisitos e regras de negócio.
+- **Tomada de Decisão**: definição de prioridades e avaliação de soluções.
+- **Organização e Gestão de Tempo**: planejamento e acompanhamento das entregas.
+- **Adaptabilidade**: adequação às mudanças de requisitos e desafios técnicos.
+- **Oratória**: condução de apresentações e demonstrações do produto.
+- **Atenção aos Detalhes**: identificação de inconsistências visuais e funcionais.
+
 ### 🐸 [**Atmos • 2025.2**](https://github.com/SkyFlyTeam/Atmos-documentation)
 
 <img src="arquivos/Atmos.png" width="100"/>

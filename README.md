@@ -15,7 +15,7 @@ Para saber **mais sobre mim**, acesse os links abaixo:
 ## 📚 Resumo sobre mim
 
 **Formação**
-- Estudante de **Desenvolvimento de Software Multiplataforma** (4° semestre | Matutino) na FATEC São José dos Campos (2024 – 2026)
+- Estudante de **Desenvolvimento de Software Multiplataforma** (5° semestre | Matutino) na FATEC São José dos Campos (2024 – 2027)
 - Técnica em **Desenvolvimento de Sistemas** pela ETEC Professora Ilza Nascimento Pintus (2021 – 2023)
 
 **Experiência anterior:**
