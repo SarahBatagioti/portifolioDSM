@@ -1,6 +1,6 @@
 # 🌟 Portfólio de Sarah Batagioti! 🌟
 
-<img src="arquivos/Sarah.png" width="450" align="left" alt="Sarah" />  
+<img src="arquivos/SarahFoto.png" width="450" align="left" alt="Sarah" />  
 
 Olá! Eu sou a Sarah — seja muito bem-vindo(a) ao meu portfólio 😊✨  
 Aqui você encontrará um pouco da minha trajetória profissional, alguns dos projetos que desenvolvi e os principais canais para entrar em contato comigo.  
